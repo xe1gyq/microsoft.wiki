@@ -47,6 +47,22 @@
   - Ambiente y herramientas de desarollo para apps nuevas y existentes.
   - Mayor rentabilidad con Azure Hybrid benefit + Azure RI, (hasta un 67% menor que AWS.
   - Soporte tecnico integral en una sola fuente.
+- Azure es el mejor destino para lift-and-shift de aplicaciones SQL Server.
+  - Inteligencia integrada.
+  - Innovacion en productividad y desempenio.
+  - Migracion perfecta y compatible.
+  - TCO competitivo.
+  - E.g. Carga de trabajo existente
+    - Re-host
+      - Azure Virtual Machines. 
+      -  Instancia gestionada de AzureSQL Database.
+    -  Re-build
+      - PaaS
+- Azure es el mejor destino para tus cargas de trabajo de codigo abierto/OSS
+  - OpenJDK
+    - Apache Tomcat implements several Java EE specifications including Java Servlet, JavaServer Pages, Java EL, and WebSocket, and provides a "pure Java" HTTP web server environment in which Java code can run.
+    - Apache Spark is an open-source distributed general-purpose cluster-computing framework. Spark provides an interface for programming entire clusters with implicit data parallelism and fault tolerance.
+  - MySQL
 
 ## Getting Started
 
@@ -58,3 +74,11 @@
   - Azure setup guide
   - Azure migration guide
 - Start a project
+
+### Microsoft Migration Resources
+
+- https://azure.microsoft.com/en-us/overview/
+- https://docs.microsoft.com/en-us/azure/migrate/
+- https://portal.azure.com
+  - https://portal.azure.com/#blade/Microsoft_Azure_Expert/AdvisorMenuBlade/overview
+  - https://portal.azure.com/#blade/Microsoft_Azure_CostManagement/Menu/overview
