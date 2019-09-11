@@ -164,8 +164,46 @@ Red
 
 Architecture
 
-- 
+### Databases
 
+### Como implementar su aplicacion de manera mas rapida y segura
+
+- No existe una formula magica que ayude a ser un experto en DevOps en corto tiempo.
+- Los procesos llevan tiempo.
+- La iniciativa de adopcion de DevOps np son responsabilidad de TI.
+- Presente
+  - Innovacion rapida
+  - Aplicaciones menos acopladas, microservicios y contenedores
+  - Serverless
+  - Big Data
+  - Mobile
+  - Equipos DevOps centrados en los servicios
+
+Big Data
+
+- Velocity
+- Density
+- Variety
+
+Arquitectura
+
+- On-Premises
+- IaaS
+- CaaS
+- PaaS
+- FaaS
+
+Siguiente
+
+- El muro de la discordia
+
+Mapa de servicios de DevOps
+
+- Azure Boards
+- Azure Repos
+- Azure Pipelines
+- Azure Artifacts
+- Azure Test Plans
 
 ## Getting Started
 
