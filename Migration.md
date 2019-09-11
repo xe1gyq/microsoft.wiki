@@ -63,6 +63,109 @@
     - Apache Tomcat implements several Java EE specifications including Java Servlet, JavaServer Pages, Java EL, and WebSocket, and provides a "pure Java" HTTP web server environment in which Java code can run.
     - Apache Spark is an open-source distributed general-purpose cluster-computing framework. Spark provides an interface for programming entire clusters with implicit data parallelism and fault tolerance.
   - MySQL
+- On-Premise Datacenter
+  - Desventajas
+    - Grandes gastos de capital
+    - Suposiciones en cuanto a la escala con hardware estativo
+    - Costos de compliance
+  - Salga de la administracion masiva de hadrware y sistemas operativos para poder centrarse en sus aplicaciones
+  - Ganado Vs Mascota
+- Hospedaje en Azure
+  - No hay hardware que administrar
+  - Siempre actualizado
+  - Costos flexibles
+  - Implementacion mas rapida
+  - Puede conservar sus nombres de servidor preferidos
+
+### Aplicacion Tailwind
+
+Datos importantes
+
+- Capa de aplicacion - 4 servidores NodeJS
+- Capa de datos - 5 servidores
+
+Camino de migracion
+
+- Transicion a una solucion elastica
+- Reduccion de la responsabilidad
+
+Components
+
+- Infrastructure Services
+  - Computo
+  - Almacenamiento
+  - Red
+- Platform Services
+  - Security and Management
+  - Compute
+  - Integration
+  - Media & CDN
+  - Web and mobile
+  - Analytics & IoT
+  - Developer Services
+  - Data
+  - Hybrid Operations
+
+Maquinas Virtuales
+
+- Imagenes de Sistemas Operativos populares
+- Recursos segun necesidades
+- Redes faciles de administrar
+- Ejecute lo que necesite
+- Seguridad, RBAC, supervision
+
+App Service, Cloud Functions
+
+> Build, deploy, and scale web apps on a fully managed platform [App Service](https://azure.microsoft.com/en-us/services/app-service/)
+> More than just event-driven serverless compute [Azure Functions](https://azure.microsoft.com/en-us/services/functions/)
+
+- Runtimes para .NET, Node.js, PHP, Java, Python
+- Menor mantenimiento
+- Implemente contenedores
+- Mejor escala e integracion con herramientas de CI/CD
+- Configuraciones predeterminadas
+- Administre CORS, SSL, DNS
+
+Servicio de base de datos
+
+- menor mantenimiento
+- Varias opciones para diferentes cargas de trabajo
+- Varias APIs
+- Se administran
+
+Red
+
+- DNS Global
+- Redes virtuales
+- Content Delivery Network (CDN), caching, load, balancing, firewalls
+  - [Azure CDN Coverage by Metro](https://docs.microsoft.com/en-us/azure/cdn/cdn-pop-locations)
+  - Akamai
+  - Verizon
+  - Microsoft
+- Soluciones hibridas para integracion con on-premise.
+- Architecture
+  - Azure Virtual Network
+  - Azure SQL Database
+  - Azure Storage
+  - Internet
+
+### Demo
+
+- Donovan Brown
+  - https://twitter.com/donovanbrown?lang=en
+- Visual Studio
+  - Target framework
+    - .NET Core 2.2
+  - localhost:44315 
+  - Publish
+    - Azure App Service
+    - Azure App Service Linux
+  - http://webappgdl.azurewebsites.net/
+
+Architecture
+
+- 
+
 
 ## Getting Started
 
